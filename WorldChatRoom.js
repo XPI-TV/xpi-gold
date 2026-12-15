@@ -1,4 +1,4 @@
-/**
+/** ^ TAP HERE
  * XPI-GOLD WORLD CHAT ROOM
  * Black Gold Luxury Edition - Real-time Global Chat
  * Author: XPI-TV
