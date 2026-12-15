@@ -26,14 +26,12 @@ jobs:
         run: |
           ls -la
           ls -la app/
-          echo "Checking for gradlew..."
-          find . -name "gradlew" -type f 2>/dev/null || echo "No gradlew found - will use gradle directly"
+          find . -name "gradlew" -type f 2>/dev/null || echo "No gradlew"
       
       - name: Build Debug APK
         run: |
           cd app
-          gradle assembleDebug --no-daemon --stacktrace
-        continue-on-error: false
+          gradle assembleDebug --no-daemon
       
       - name: Upload APK
         uses: actions/upload-artifact@v4
