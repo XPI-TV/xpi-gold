@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "XPI GOLD",
+    "slug": "xpi-gold",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "xpi-gold",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.xpi.gold"
+    },
+    "ios": {
+      "bundleIdentifier": "com.xpi.gold"
+    }
+  }
+}
